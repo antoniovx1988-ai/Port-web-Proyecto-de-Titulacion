@@ -76,7 +76,7 @@ const SITE = {
     visor: { id: "visor", fx: "blueprint", title: "Bocetos y renders",
       media: [
         { src: "assets/render-3d-general.webp", label: "Render 3D general",
-          video: "https://youtu.be/-IFEZsLC0hk" /* enlace del video del render (YouTube, Vimeo, Drive o assets/archivo.mp4) */ },
+          video: "https://youtu.be/Dfwyc41j9Pc" /* enlace del video del render (YouTube, Vimeo, Drive o assets/archivo.mp4) */ },
         { src: "assets/boceto-2d.webp", label: "Boceto 2D" },
         { src: "assets/maqueta-plastilina.webp", label: "Maqueta en plastilina" } ] },
     sistema: { id: "sistema", fx: "network", title: "Arquitectura del sistema",
