@@ -45,7 +45,7 @@ const SITE = {
         ficha: [["Técnica", "Escultura robótica e instalación interactiva"], ["Materiales", "Estructura metálica, sensores ultrasónicos, LEDs, Arduino, locomoción hexápoda y base resonante"], ["Dimensiones", "Variables"]],
         concepto: `Traslada el comportamiento biológico de un virus al funcionamiento de un sistema cibernético que percibe y responde al entorno (Wiener, Weibel, Zielinski). Demuestra cómo la tecnología y la retroalimentación sensorial convierten a la escultura en un organismo con comportamiento propio.`,
         media: [{ src: "assets/obra4-bacteriofago.webp", label: "Bacteriófago T4" }],
-        video: "" /* pega aquí el enlace del video de funcionamiento */ }
+        video: "https://youtu.be/-IFEZsLC0hk" /* enlace del video de funcionamiento */ }
     ]
   },
 
@@ -76,7 +76,7 @@ const SITE = {
     visor: { id: "visor", fx: "blueprint", title: "Bocetos y renders",
       media: [
         { src: "assets/render-3d-general.webp", label: "Render 3D general",
-          video: "" /* pega aquí el enlace del video del render (YouTube, Vimeo, Drive o assets/archivo.mp4) */ },
+          video: "https://youtu.be/-IFEZsLC0hk" /* enlace del video del render (YouTube, Vimeo, Drive o assets/archivo.mp4) */ },
         { src: "assets/boceto-2d.webp", label: "Boceto 2D" },
         { src: "assets/maqueta-plastilina.webp", label: "Maqueta en plastilina" } ] },
     sistema: { id: "sistema", fx: "network", title: "Arquitectura del sistema",
