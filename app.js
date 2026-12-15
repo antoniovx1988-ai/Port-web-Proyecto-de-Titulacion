@@ -67,7 +67,7 @@ const pick = (items, id) => items.find(i => i.id === id) || items[0];
 
 function home() {
   FX.set('rings'); subnav.hidden = true; subsHere = [];
-  return `<section class="home"><div class="home-head"><p class="meta">${SITE.program}</p><h1>${SITE.title}</h1><p class="authors">${SITE.authors}</p></div>
+  return `<section class="home"><div class="home-head"><h1>${SITE.title}</h1><p class="authors">${SITE.authors}</p></div>
   <div class="glass statement"><h2 class="label">Statement de artista</h2><div class="cols">${SITE.statement.map(p => `<p>${p}</p>`).join('')}</div></div>
   <nav class="portals" aria-label="Secciones">${SITE.portals.map(p => `<a href="#/${p.to}"><span class="meta">${p.n}</span><strong>${p.t}</strong><em>${p.d}</em></a>`).join('')}</nav></section>`;
 }

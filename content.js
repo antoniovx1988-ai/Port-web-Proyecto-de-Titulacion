@@ -11,7 +11,6 @@
 const SITE = {
   title: "Una mirada artística desde los futuros especulativos para la creación de seres artificiales",
   authors: "Eva Quezada & Antonio Viñachi",
-  program: "Taller de Titulación — Arte y Nuevos Medios · FAUCE · Universidad Central del Ecuador",
 
   statement: [
     `Nuestra práctica artística se construye desde el dibujo, la escultura y los nuevos medios, mediante materiales y recursos que permiten investigar la forma, el volumen y sus posibilidades de transformación. Nos interesa la naturaleza como un campo de formas de existencia y como punto de partida para imaginar otras configuraciones entre lo orgánico y lo artificial, orientadas a la creación de seres artificiales y atravesadas por un interés particular en la ciencia ficción.`,
